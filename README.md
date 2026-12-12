@@ -43,6 +43,14 @@ EventPulse is a full-stack Event Ticket Booking System built for the Incubyte **
 - **Delete Event**: Safely remove unbooked events (events with existing bookings are protected with `409 Conflict`).
 
 ---
+#login page 
+<img width="1658" height="848" alt="ChatGPT Image Dec 13, 2026, 02_51_01 AM" src="https://github.com/user-attachments/assets/8d7d2aa6-85e8-44e0-9abc-917c342856ca" />
+<img width="1537" height="813" alt="ChatGPT Image Dec 13, 2026, 02_50_53 AM" src="https://github.com/user-attachments/assets/df1c6b3d-989d-4926-98b8-2ec561fc930f" />
+
+<img width="1655" height="812" alt="ChatGPT Image Dec 13, 2026, 02_50_41 AM" src="https://github.com/user-attachments/assets/20b28d4a-dd66-41c3-a925-fe08c81d0e5a" />
+
+
+<img width="1577" height="876" alt="ChatGPT Image Dec 13, 2026, 02_50_32 AM" src="https://github.com/user-attachments/assets/da09589b-ecff-41a7-a2a7-6aa3d848dee4" />
 
 ## Project Folder Structure
 
