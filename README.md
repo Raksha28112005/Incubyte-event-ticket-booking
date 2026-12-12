@@ -312,6 +312,7 @@ Verified prior to finalizing documentation:
 
 > Add captured screenshots to the `screenshots/` directory and update the image paths below before final submission.
 
+- **Login & Registration** — `![Login and Registration](screenshots/login-register.png)` *(pending capture)*
 - **Browse & Search Events** — `![Browse Events](screenshots/browse-events.png)` *(pending capture)*
 - **Event Details & Ticket Booking** — `![Event Details](screenshots/event-details-booking.png)` *(pending capture)*
 - **My Bookings & Cancellation** — `![My Bookings](screenshots/my-bookings.png)` *(pending capture)*
