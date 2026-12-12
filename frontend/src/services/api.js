@@ -1,8 +1,9 @@
 import axios from 'axios'
 
+const configuredApiUrl = (import.meta.env.VITE_API_BASE_URL || '').trim().replace(/\/+$/, '')
+
 export const API_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL ??
-  (import.meta.env.DEV ? '' : 'http://127.0.0.1:8000')
+  configuredApiUrl || (import.meta.env.DEV ? '' : 'http://127.0.0.1:8000')
 
 export const TOKEN_STORAGE_KEY = 'event_booking_token'
 export const AUTH_EXPIRED_EVENT = 'eventpulse:auth-expired'
