@@ -332,7 +332,3 @@ Verified prior to finalizing documentation:
 - **Frontend Implementation**: Scaffolded the React + Vite + Tailwind CSS application, Axios JWT interceptors, protected routing, search/filter controls, booking flow, My Bookings cancellation UI, and Admin Dashboard.
 - **Verification**: Ran Pytest suites, database parity checks, `oxlint`, and `vite build` after changes and reviewed outputs directly.
 
-### Reflection on Impact
-> **[DRAFT — Review & Personalize Before Submission]**
->
-> Using AI assistants accelerated boilerplate setup (FastAPI routing structure, Tailwind CSS layouts, and parameterized Pytest cases) so I could spend more time validating business rules, transaction atomicity, and edge cases like simultaneous bookings, past-event guards, and legacy password upgrades. Reviewing AI-generated code against the assessment specification caught important integration details—such as aligning endpoint routes with the kata spec, ensuring PostgreSQL timezone consistency, and configuring the Vite `/api` dev proxy—reinforcing that AI output must always be verified with real tests rather than trusted blindly.
