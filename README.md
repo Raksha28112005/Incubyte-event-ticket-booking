@@ -30,7 +30,7 @@ EventPulse is a full-stack Event Ticket Booking System built for the Incubyte **
 
 ### Customer Features
 - **Account Registration & Login**: Register with name, email, password, and confirm-password validation; sign in to receive a signed JWT access token.
-- **Browse Upcoming Events**: View upcoming events with category badges, event codes, venue, date/time, ticket price, and real-time seat availability.
+- **Browse Upcoming Events & Quick Book**: View upcoming events with category badges, event codes, venue, date/time, ticket price, real-time seat availability, and an inline **Book** button (disabled automatically if sold out or started).
 - **Search & Multi-Filter Discovery**: Filter upcoming events via `GET /api/events/search` by keyword (`search`), event name, venue, category, start/end date range, and min/max ticket price, with instant result counts and empty-state reset.
 - **Event Details & Ticket Booking**: Inspect full event details, choose ticket quantity (`>= 1` and `<= available_seats`), preview total price, submit bookings (`POST /api/events/{event_id}/book`), and see booking confirmation with refreshed seat counts. Sold-out and already-started events disable booking automatically.
 - **My Bookings & Cancellation**: View personal booking history (`GET /api/bookings/me`) with snapshot ticket pricing, booking timestamps, and status (`confirmed` / `cancelled`), and cancel eligible upcoming bookings (`POST /api/bookings/{booking_id}/cancel`) with confirmation prompt and automatic seat restoration.
